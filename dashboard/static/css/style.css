@@ -1,0 +1,82 @@
+/* Body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    /* Ensures the body takes up the full viewport height */
+    min-height: 100vh;
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    margin: 25px 0;
+    font-size: 2.2rem;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Map & Heatmap containers */
+#map, #heatmap {
+    margin: 20px auto;
+    border-radius: 12px;
+    background-color: #fff;
+    height: 500px;
+    width: 90%;
+    /* Standard box-shadow syntax */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease-in-out; /* Added ease-in-out for smoother transition */
+}
+
+#map:hover, #heatmap:hover {
+    transform: scale(1.02);
+}
+
+/* KPI Panel */
+#kpi {
+    width: 90%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: space-around;
+    /* Use 'rgba' for transparency */
+    background: rgba(255,255,255,0.1);
+    /* For better cross-browser compatibility */
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease-in-out;
+}
+
+#kpi:hover {
+    transform: scale(1.01);
+}
+
+#kpi p {
+    margin: 0;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #fff;
+}
+
+/* Buttons (for future UI elements) */
+button {
+    /* **COMPLETED/CORRECTED THIS SECTION** */
+    background: linear-gradient(90deg, #ff7e5f, #feb47b); /* Example gradient */
+    color: #1e3c72; /* Dark color for text contrast */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #fe8c54, #ffb88a); /* Slightly different hover gradient */
+    transform: translateY(-2px);
+}
